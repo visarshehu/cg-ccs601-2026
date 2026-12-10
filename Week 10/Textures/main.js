@@ -17,6 +17,14 @@ const earthMaterial = new THREE.MeshStandardMaterial({
     map: earthTexture
 });
 
+const boxGeometry = new THREE.BoxGeometry(1.5, 1.5, 1.5);
+const boxMaterial = new THREE.MeshStandardMaterial({
+    map: earthTexture
+});
+const boxMesh = new THREE.Mesh(boxGeometry, boxMaterial);
+boxMesh.position.set(3, 0, 0);
+scene.add(boxMesh);
+
 const earthMesh = new THREE.Mesh(sphereGeometry, earthMaterial);
 scene.add(earthMesh);
 
